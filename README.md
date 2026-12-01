@@ -18,7 +18,7 @@ Esta iteración amplía la funcionalidad base del sistema añadiendo la entidad 
 
 ## Enlace al video de explicacion
 
-* [Ver demostración del sistema en YouTube](AQUI_VA_TU_ENLACE_DE_YOUTUBE)
+* [Ver demostración del sistema en YouTube](https://youtu.be/jkeqvmBTP7g)
 
 ---
 
